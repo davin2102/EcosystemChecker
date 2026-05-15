@@ -1,5 +1,6 @@
 # EcosystemChecker
 AI Ecosystem Checker with Visual Markers
+
 An automated environmental analysis tool that uses Computer Vision to evaluate green spaces and water bodies from images. The application provides data-driven ecological suggestions and generates a visual "improvement map" using a web-based interface.
 
 🚀 Overview
